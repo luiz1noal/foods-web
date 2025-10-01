@@ -1,0 +1,48 @@
+.pedido {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+  transition: background-color 0.3s;
+  font-family: Arial, sans-serif;
+}
+
+.pedido.recebido {
+  background-color: #f8f9fa; /* cinza claro */
+}
+
+.pedido.preparo {
+  background-color: #fff3cd; /* amarelo */
+}
+
+.pedido.pronto {
+  background-color: #d4edda; /* verde */
+}
+
+.pedido strong {
+  display: inline-block;
+  width: 80px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+#pedidos {
+  max-width: 500px;
+  margin: auto;
+}

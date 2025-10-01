@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Foods</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    
+    <label for="usuario">Nome do Usuário:</label>
+    <input type="text" id="usuario" placeholder="Digite seu nome">
+
+    <label for="tipo">Tipo de Usuário:</label>
+    <select id="tipo">
+      <option value="cozinha">Cozinha</option>
+      <option value="caixa">Caixa</option>
+      <option value="gerencia">Gerência</option>
+    </select>
+
+    <button onclick="login()">Entrar</button>
+    <br><br>
+    <button onclick="cadastrar()">Cadastrar</button>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
